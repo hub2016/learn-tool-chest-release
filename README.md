@@ -1,2 +1,2 @@
-# learn-tool-chest-release
+# 学具宝安装包 Xuejubao-<版本>-x64.exe
 学具宝安装包与自动更新文件（不含源代码）
